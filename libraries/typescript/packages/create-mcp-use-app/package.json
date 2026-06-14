@@ -54,12 +54,12 @@
     "ink-text-input": "^6.0.0",
     "ora": "^9.0.0",
     "react": "^19.2.3",
-    "tar": "^7.4.3"
+    "tar": "^7.5.11"
   },
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",
     "@types/tar": "^7.0.87",
-    "vitest": "^4.0.17"
+    "vitest": "^4.1.0"
   },
   "publishConfig": {
     "access": "public"
