@@ -35,7 +35,7 @@
     "mcp-use": "workspace:*",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-router": "^7.13.0",
+    "react-router": "^7.15.1",
     "tailwindcss": "^4.2.0",
     "zod": "4.3.5"
   },
@@ -47,7 +47,7 @@
     "@vitejs/plugin-react": "^5.1.4",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
-    "vite": "^7.3.1"
+    "vite": "^7.3.5"
   },
   "overrides": {
     "sugarss": "^5.0.1",
