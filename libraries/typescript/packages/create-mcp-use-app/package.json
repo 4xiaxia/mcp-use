@@ -59,7 +59,7 @@
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",
     "@types/tar": "^7.0.87",
-    "vitest": "^4.0.17"
+    "vitest": "^4.1.0"
   },
   "publishConfig": {
     "access": "public"
